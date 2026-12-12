@@ -15,4 +15,5 @@ Mobile Architect at **Kuika**, working on the architecture behind mobile apps an
 - **Backend & Cloud:** Node.js · Firebase · REST APIs · Docker
 - **CI/CD & Release:** Jenkins · Azure DevOps · Fastlane · TestFlight · App Store Connect · Google Play
 - **Tools:** Xcode · Git · Figma · Postman · Claude Code
+  
 [LinkedIn](https://www.linkedin.com/in/selin-çağlar-011065207/) · [Medium](https://medium.com/@sselincaglarr) 
